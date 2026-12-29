@@ -17,19 +17,23 @@ Curated links for developing with [M5Stack](https://m5stack.com/) devices using 
 
 ## Libraries
 
-- [M5Unified](https://github.com/m5stack/M5Unified) ![](https://shvyac.github.io/b/m5stack/M5Unified.svg) — Recommended unified driver for most M5 controllers (LCD, buttons, touch, audio, IMU, power, RTC); 0.3.0 makes rotation 0 the upright orientation on every board and requires M5GFX 0.3.0; 0.3.1 adds `M5.Buzzer` and support for newer boards such as StamP4XHub and CoreMatrix ([releases](https://github.com/m5stack/M5Unified/releases))
+- [M5Unified](https://github.com/m5stack/M5Unified) ![](https://shvyac.github.io/b/m5stack/M5Unified.svg) — Recommended unified driver for most M5 controllers (LCD, buttons, touch, audio, IMU, power, RTC); 0.3.0 makes rotation 0 the upright orientation on every board and requires M5GFX 0.3.0; 0.3.1 adds `M5.Buzzer` and support for newer boards such as StamP4XHub and CoreMatrix; 0.3.2 (Dec 2026) adds preliminary PaperColor Max and M5Roller72 support and on-screen touch buttons for CoreP4X ([releases](https://github.com/m5stack/M5Unified/releases))
 - [M5GFX](https://github.com/m5stack/M5GFX) ![](https://shvyac.github.io/b/m5stack/M5GFX.svg) — Graphics library used by M5Unified (fonts, canvas, displays, board auto-detection)
 - [LovyanGFX](https://github.com/lovyan03/LovyanGFX) ![](https://shvyac.github.io/b/lovyan03/LovyanGFX.svg) — Fast SPI/parallel/QSPI LCD and e-paper graphics library for ESP32, RP2040 and SAMD51; the upstream engine of M5GFX, handy for non-M5 displays
 - [M5Stack (legacy)](https://github.com/m5stack/M5Stack) ![](https://shvyac.github.io/b/m5stack/M5Stack.svg) — Classic Arduino library for M5Stack Core / Basic / Gray / Fire (officially deprecated; use M5Unified + M5GFX for new code)
 - [M5UnitUnified](https://github.com/m5stack/M5UnitUnified) ![](https://shvyac.github.io/b/m5stack/M5UnitUnified.svg) — Unified drivers for Unit-series peripherals
-- [M5Chain](https://github.com/m5stack/M5Chain) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/m5stack/M5Chain.svg) — Official Arduino library for the daisy-chainable Chain series (Chain Key, Chain Joystick and more)
+- [M5Chain](https://github.com/m5stack/M5Chain) ![](https://shvyac.github.io/b/m5stack/M5Chain.svg) — Official Arduino library for the daisy-chainable Chain series (Chain Key, Chain Joystick and more)
 - [M5Cardputer](https://github.com/m5stack/M5Cardputer) ![](https://shvyac.github.io/b/m5stack/M5Cardputer.svg) — Board library (keyboard etc.) for Cardputer and Cardputer-Adv, built on M5Unified
+- [M5Dial](https://github.com/m5stack/M5Dial) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/m5stack/M5Dial.svg) — Board library for M5Dial (round touch display + rotary encoder), built on M5Unified
+- [M5StamPLC](https://github.com/m5stack/M5StamPLC) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/m5stack/M5StamPLC.svg) — Official Arduino library for StamPLC, M5Stack's Stamp-S3-based PLC controller
 - [StackChan-BSP](https://github.com/m5stack/StackChan-BSP) ![](https://shvyac.github.io/b/m5stack/StackChan-BSP.svg) — Arduino board support package for the official StackChan desktop robot (CoreS3-based; [docs](https://docs.m5stack.com/en/StackChan))
 - [M5Module-LLM](https://github.com/m5stack/M5Module-LLM) ![](https://shvyac.github.io/b/m5stack/M5Module-LLM.svg) — Arduino library for the Module LLM (M140) offline AI module ([docs](https://docs.m5stack.com/en/module/Module-LLM))
 - [m5stack-avatar](https://github.com/stack-chan/m5stack-avatar) ![](https://shvyac.github.io/b/stack-chan/m5stack-avatar.svg) — Animated avatar-face library (the original Stack-chan face; works with M5Unified)
 - [stackchan-arduino](https://github.com/stack-chan/stackchan-arduino) ![](https://shvyac.github.io/b/stack-chan/stackchan-arduino.svg) — Stack-chan library for the Arduino framework (servo control incl. SCS serial servos, settings via YAML on SD), used with m5stack-avatar
+- [M5Stack-SD-Updater](https://github.com/tobozo/M5Stack-SD-Updater) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tobozo/M5Stack-SD-Updater.svg) — Customizable menu system that loads apps from the microSD card; works with M5Stack, M5Unified and ESP32-Chimera-Core
+- [gob_unifiedButton](https://github.com/GOB52/gob_unifiedButton) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GOB52/gob_unifiedButton.svg) — Adds software touch buttons for CoreS3 and Tough that behave like the classic `M5.BtnX` buttons
 - [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) ![](https://shvyac.github.io/b/Bodmer/TFT_eSPI.svg) — Arduino and PlatformIO TFT library optimised for STM32, ESP8266, ESP32, and RP2040
-- [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/earlephilhower/ESP8266Audio.svg) — Plays MP3, AAC, FLAC, WAV, MIDI and more on ESP32 / ESP8266 / Pico; used by the M5Unified MP3 and web radio examples (GPL-3.0)
+- [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio) ![](https://shvyac.github.io/b/earlephilhower/ESP8266Audio.svg) — Plays MP3, AAC, FLAC, WAV, MIDI and more on ESP32 / ESP8266 / Pico; used by the M5Unified MP3 and web radio examples (GPL-3.0)
 - [arduino-esp32](https://github.com/espressif/arduino-esp32) ![](https://shvyac.github.io/b/espressif/arduino-esp32.svg) — Espressif's official Arduino core for ESP32 / S3 / C3 / C5 / C6 / H2 / P4 / S31, which the M5Stack board package is built on; 4.0.0 (ESP-IDF v6.1.1) is a new major version, so check which core your board package uses before porting sketches
 
 ## Examples
@@ -39,8 +43,9 @@ Curated links for developing with [M5Stack](https://m5stack.com/) devices using 
 - [M5Stack library examples](https://github.com/m5stack/M5Stack/tree/master/examples) — Legacy Core examples (Basics, Modules, and more)
 - [lv_m5_emulator](https://github.com/m5stack/lv_m5_emulator) ![](https://shvyac.github.io/b/m5stack/lv_m5_emulator.svg) — Run LVGL (v8 / v9) UIs for M5 devices on your PC via PlatformIO + M5GFX (Fire, Core2, CoreS3, Dial, Tab5; EEZ Studio support)
 - [StackChan](https://github.com/m5stack/StackChan) ![](https://shvyac.github.io/b/m5stack/StackChan.svg) — Official open-source StackChan resources: robot firmware, remote-controller firmware, iOS/Android app and server source
-- [Launcher](https://github.com/bmorcelli/Launcher) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/bmorcelli/Launcher.svg) — Firmware launcher for M5Stack and other ESP32 devices; installs apps from SD card or over the air (M5Burner or GitHub links)
-- [furble](https://github.com/gkoh/furble) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/gkoh/furble.svg) — PlatformIO project that turns M5StickC-series and Core2 devices into a Bluetooth shutter remote for Fujifilm, Canon, Ricoh, Nikon and Sony cameras; a practical M5Unified example
+- [Launcher](https://github.com/bmorcelli/Launcher) ![](https://shvyac.github.io/b/bmorcelli/Launcher.svg) — Firmware launcher for M5Stack and other ESP32 devices; installs apps from SD card or over the air (M5Burner or GitHub links)
+- [furble](https://github.com/gkoh/furble) ![](https://shvyac.github.io/b/gkoh/furble.svg) — PlatformIO project that turns M5StickC-series and Core2 devices into a Bluetooth shutter remote for Fujifilm, Canon, Ricoh, Nikon and Sony cameras; a practical M5Unified example
+- [M5Stack_FlipBookSD](https://github.com/GOB52/M5Stack_FlipBookSD) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GOB52/M5Stack_FlipBookSD.svg) — Streams video files in their original format from the SD card on M5Stack
 
 ## Hardware & schematics
 
@@ -54,7 +59,7 @@ Curated links for developing with [M5Stack](https://m5stack.com/) devices using 
 - [M5Stack Community Forum](https://community.m5stack.com/) — Official forum (Arduino under Software)
 - [日本語フォーラム](https://community.m5stack.com/category/14/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0) — Japanese community section
 - [m5stack on GitHub](https://github.com/m5stack) — Official organization repositories
-- [awesome-m5stack-cardputer](https://github.com/terremoth/awesome-m5stack-cardputer) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/terremoth/awesome-m5stack-cardputer.svg) — Community awesome list of Cardputer firmware, libraries and accessories
+- [awesome-m5stack-cardputer](https://github.com/terremoth/awesome-m5stack-cardputer) ![](https://shvyac.github.io/b/terremoth/awesome-m5stack-cardputer.svg) — Community awesome list of Cardputer firmware, libraries and accessories
 
 ## shvyac's awesome lists
 
